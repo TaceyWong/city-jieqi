@@ -1,0 +1,1190 @@
+{
+  "city": "开封",
+  "seal": "开封",
+  "year": 2026,
+  "pace": "fast",
+  "lat": 34.8,
+  "lon": 114.31,
+  "zone": "Asia/Shanghai",
+  "shots": [
+    {
+      "term": "立春",
+      "date": "2026-02-04",
+      "longitude": 315,
+      "title": "盘鼓迎春",
+      "kind": "表演",
+      "scene": "开封盘鼓队在街头击鼓迎春, 红衣鼓手围着一面蒙皮大鼓, 鼓槌扬起, 红绸翻飞, 节庆气氛",
+      "line": "从表心一根高高扬起的鼓槌斜指向立春刻度",
+      "source": "https://www.cctv-cmpany.net/zhengfufz/80775.html",
+      "fx": "none",
+      "file": "00.png",
+      "panel": "full",
+      "axis": [
+        0.47,
+        0.5,
+        0.47,
+        0.04
+      ],
+      "aim": "measured phi=-90deg: 鼓槌竖直向上, 基部鼓面中心",
+      "zoom": 1.0,
+      "flip": false,
+      "_axis_note": "鼓槌竖直向上, 基部鼓面中心",
+      "beam": [
+        200,
+        238,
+        255
+      ],
+      "light": {
+        "elevation": 38.2,
+        "azimuth": 168.8,
+        "cue": "高位日光, 影子短而清楚",
+        "tone": [
+          1,
+          1.01,
+          1.01
+        ],
+        "beam": [
+          200,
+          238,
+          255
+        ]
+      },
+      "angle": 0,
+      "season": "春",
+      "period": "02-04",
+      "moment": "03:55",
+      "prompt": "Create a square fine-art documentary photograph of 开封. 开封盘鼓队在街头击鼓迎春, 红衣鼓手围着一面蒙皮大鼓, 鼓槌扬起, 红绸翻飞, 节庆气氛. 高位日光, 影子短而清楚. Dark cinematic grade, deep shadows, muted warm highlights, macro or aerial perspective, natural phenology of 立春 (February 04). Natural texture, deep edge shadows, crisp center. 从表心一根高高扬起的鼓槌斜指向立春刻度. The single dominant natural linear feature starts precisely at frame center, extends toward 12 o'clock straight for 45% of picture width. Keep the point of contact unobstructed. Physically correct overlaps. No graphic lines, clock, text, signs, watermark, border or collage."
+    },
+    {
+      "term": "雨水",
+      "date": "2026-02-18",
+      "longitude": 330,
+      "title": "杏花春雨",
+      "kind": "生态",
+      "scene": "开封杏花营粉白杏花枝头带雨, 花瓣沾着雨滴, 细雨如丝",
+      "line": "从表心一枝杏花斜伸向雨水刻度, 花枝为主轴",
+      "source": "https://m.v8383.com/d/202607/t20260709_7003408.html",
+      "fx": "water",
+      "file": "01.png",
+      "panel": "full",
+      "axis": [
+        0.42,
+        0.45,
+        0.79,
+        0.17
+      ],
+      "aim": "measured phi=-37deg: 杏花枝左下-右上对角, 基部枝上花朵处",
+      "zoom": 1.0,
+      "flip": false,
+      "_axis_note": "杏花枝左下-右上对角, 基部枝上花朵处",
+      "beam": [
+        245,
+        245,
+        245
+      ],
+      "light": {
+        "elevation": 42.8,
+        "azimuth": 167.7,
+        "cue": "高位日光, 影子短而清楚",
+        "tone": [
+          1,
+          1.01,
+          1.01
+        ],
+        "beam": [
+          245,
+          245,
+          245
+        ]
+      },
+      "angle": 30,
+      "season": "春",
+      "period": "02-18",
+      "moment": "23:46",
+      "prompt": "Create a square fine-art documentary photograph of 开封. 开封杏花营粉白杏花枝头带雨, 花瓣沾着雨滴, 细雨如丝. 高位日光, 影子短而清楚. Dark cinematic grade, deep shadows, muted warm highlights, macro or aerial perspective, natural phenology of 雨水 (February 18). Natural texture, deep edge shadows, crisp center. 从表心一枝杏花斜伸向雨水刻度, 花枝为主轴. The single dominant natural linear feature starts precisely at frame center, extends toward 1 o'clock straight for 45% of picture width. Keep the point of contact unobstructed. Physically correct overlaps. No graphic lines, clock, text, signs, watermark, border or collage."
+    },
+    {
+      "term": "惊蛰",
+      "date": "2026-03-05",
+      "longitude": 345,
+      "title": "汴河垂柳",
+      "kind": "生态",
+      "scene": "汴河岸边垂柳抽出嫩绿新芽, 万条柳丝低垂拂水",
+      "line": "从表心一根柳枝垂向惊蛰刻度, 柳丝为主轴",
+      "source": "https://visitcn.com.cn/zh/provinces/henan/kaifeng/things-to-do",
+      "fx": "none",
+      "file": "02.png",
+      "panel": "full",
+      "axis": [
+        0.55,
+        0.47,
+        0.24,
+        0.81
+      ],
+      "aim": "measured phi=132deg: 垂柳枝梢下垂向左下, 基部枝中段",
+      "zoom": 1.0,
+      "flip": false,
+      "_axis_note": "垂柳枝梢下垂向左下, 基部枝中段",
+      "beam": [
+        255,
+        235,
+        150
+      ],
+      "light": {
+        "elevation": 48.4,
+        "azimuth": 167.1,
+        "cue": "高位日光, 影子短而清楚",
+        "tone": [
+          1,
+          1.01,
+          1.01
+        ],
+        "beam": [
+          255,
+          235,
+          150
+        ]
+      },
+      "angle": 60,
+      "season": "春",
+      "period": "03-05",
+      "moment": "21:50",
+      "prompt": "Create a square fine-art documentary photograph of 开封. 汴河岸边垂柳抽出嫩绿新芽, 万条柳丝低垂拂水. 高位日光, 影子短而清楚. Dark cinematic grade, deep shadows, muted warm highlights, macro or aerial perspective, natural phenology of 惊蛰 (March 05). Natural texture, deep edge shadows, crisp center. 从表心一根柳枝垂向惊蛰刻度, 柳丝为主轴. The single dominant natural linear feature starts precisely at frame center, extends toward 2 o'clock straight for 45% of picture width. Keep the point of contact unobstructed. Physically correct overlaps. No graphic lines, clock, text, signs, watermark, border or collage."
+    },
+    {
+      "term": "春分",
+      "date": "2026-03-20",
+      "longitude": 0,
+      "title": "州桥遗址",
+      "kind": "地标",
+      "scene": "开封州桥遗址石拱横跨汴河, 桥拱与水中倒影相映, 青石斑驳",
+      "line": "从表心沿州桥拱顶中线伸向春分刻度",
+      "source": "https://visitcn.com.cn/zh/provinces/henan/kaifeng/things-to-do",
+      "fx": "water",
+      "file": "03.png",
+      "panel": "full",
+      "axis": [
+        0.45,
+        0.5,
+        0.8,
+        0.2
+      ],
+      "aim": "measured phi=-41deg: 桥面左下-右上对角, 基部桥中",
+      "zoom": 1.0,
+      "flip": false,
+      "_axis_note": "桥面左下-右上对角, 基部桥中",
+      "beam": [
+        140,
+        225,
+        255
+      ],
+      "light": {
+        "elevation": 54.3,
+        "azimuth": 166.9,
+        "cue": "高位日光, 影子短而清楚",
+        "tone": [
+          1,
+          1.01,
+          1.01
+        ],
+        "beam": [
+          140,
+          225,
+          255
+        ]
+      },
+      "angle": 90,
+      "season": "春",
+      "period": "03-20",
+      "moment": "22:37",
+      "prompt": "Create a square fine-art documentary photograph of 开封. 开封州桥遗址石拱横跨汴河, 桥拱与水中倒影相映, 青石斑驳. 高位日光, 影子短而清楚. Dark cinematic grade, deep shadows, muted warm highlights, macro or aerial perspective, natural phenology of 春分 (March 20). Natural texture, deep edge shadows, crisp center. 从表心沿州桥拱顶中线伸向春分刻度. The single dominant natural linear feature starts precisely at frame center, extends toward 3 o'clock straight for 45% of picture width. Keep the point of contact unobstructed. Physically correct overlaps. No graphic lines, clock, text, signs, watermark, border or collage."
+    },
+    {
+      "term": "清明",
+      "date": "2026-04-05",
+      "longitude": 15,
+      "title": "宋室风筝",
+      "kind": "技艺",
+      "scene": "宋式风筝高飞, 风筝线在空中绷直, 春风中纸鸢翻飞",
+      "line": "从表心一根绷直的风筝线伸向清明刻度",
+      "source": "https://www.cctv-cmpany.net/zhengfufz/80775.html",
+      "fx": "none",
+      "file": "04.png",
+      "panel": "full",
+      "axis": [
+        0.5,
+        0.45,
+        0.74,
+        0.06
+      ],
+      "aim": "measured phi=-59deg: 风筝线由线轴斜向右上风筝",
+      "zoom": 1.0,
+      "flip": false,
+      "_axis_note": "风筝线由线轴斜向右上风筝",
+      "beam": [
+        250,
+        230,
+        200
+      ],
+      "light": {
+        "elevation": 60.7,
+        "azimuth": 167.0,
+        "cue": "高位日光, 影子短而清楚",
+        "tone": [
+          1,
+          1.01,
+          1.01
+        ],
+        "beam": [
+          250,
+          230,
+          200
+        ]
+      },
+      "angle": 120,
+      "season": "春",
+      "period": "04-05",
+      "moment": "02:28",
+      "prompt": "Create a square fine-art documentary photograph of 开封. 宋式风筝高飞, 风筝线在空中绷直, 春风中纸鸢翻飞. 高位日光, 影子短而清楚. Dark cinematic grade, deep shadows, muted warm highlights, macro or aerial perspective, natural phenology of 清明 (April 05). Natural texture, deep edge shadows, crisp center. 从表心一根绷直的风筝线伸向清明刻度. The single dominant natural linear feature starts precisely at frame center, extends toward 4 o'clock straight for 45% of picture width. Keep the point of contact unobstructed. Physically correct overlaps. No graphic lines, clock, text, signs, watermark, border or collage."
+    },
+    {
+      "term": "谷雨",
+      "date": "2026-04-20",
+      "longitude": 30,
+      "title": "灌汤小笼",
+      "kind": "美食",
+      "scene": "开封灌汤小笼包刚出笼, 皮薄馅多, 筷子夹起一只, 热气袅袅",
+      "line": "从表心一双筷子夹起一只小笼包, 筷身为主轴",
+      "source": "https://www.gulou.gov.cn/kfsglqwz/c00202/pc/content/content_1935255435885350912.html",
+      "fx": "steam",
+      "file": "05.png",
+      "panel": "full",
+      "axis": [
+        0.42,
+        0.52,
+        0.75,
+        0.2
+      ],
+      "aim": "measured phi=-44deg: 筷子由小笼包斜向右上",
+      "zoom": 1.0,
+      "flip": false,
+      "_axis_note": "筷子由小笼包斜向右上",
+      "beam": [
+        120,
+        255,
+        190
+      ],
+      "light": {
+        "elevation": 66.2,
+        "azimuth": 166.7,
+        "cue": "高位日光, 影子短而清楚",
+        "tone": [
+          1,
+          1.01,
+          1.01
+        ],
+        "beam": [
+          120,
+          255,
+          190
+        ]
+      },
+      "angle": 150,
+      "season": "春",
+      "period": "04-20",
+      "moment": "09:29",
+      "prompt": "Create a square fine-art documentary photograph of 开封. 开封灌汤小笼包刚出笼, 皮薄馅多, 筷子夹起一只, 热气袅袅. 高位日光, 影子短而清楚. Dark cinematic grade, deep shadows, muted warm highlights, macro or aerial perspective, natural phenology of 谷雨 (April 20). Natural texture, deep edge shadows, crisp center. 从表心一双筷子夹起一只小笼包, 筷身为主轴. The single dominant natural linear feature starts precisely at frame center, extends toward 5 o'clock straight for 45% of picture width. Keep the point of contact unobstructed. Physically correct overlaps. No graphic lines, clock, text, signs, watermark, border or collage."
+    },
+    {
+      "term": "立夏",
+      "date": "2026-05-05",
+      "longitude": 45,
+      "title": "豫东麦浪",
+      "kind": "生态",
+      "scene": "开封豫东平原金绿麦田航拍, 麦浪起伏, 田垄笔直延伸",
+      "line": "从表心沿一条田垄线伸向立夏刻度",
+      "source": "https://zh.wikipedia.org/wiki/%E6%9D%9E%E5%8E%BF",
+      "fx": "none",
+      "file": "06.png",
+      "panel": "full",
+      "axis": [
+        0.5,
+        0.46,
+        0.94,
+        0.33
+      ],
+      "aim": "measured phi=-16deg: 田间土路左-右微上斜, 基部路中",
+      "zoom": 1.0,
+      "flip": false,
+      "_axis_note": "田间土路左-右微上斜, 基部路中",
+      "beam": [
+        130,
+        220,
+        250
+      ],
+      "light": {
+        "elevation": 70.9,
+        "azimuth": 165.5,
+        "cue": "高位日光, 影子短而清楚",
+        "tone": [
+          1,
+          1.01,
+          1.01
+        ],
+        "beam": [
+          130,
+          220,
+          250
+        ]
+      },
+      "angle": 180,
+      "season": "夏",
+      "period": "05-05",
+      "moment": "19:36",
+      "prompt": "Create a square fine-art documentary photograph of 开封. 开封豫东平原金绿麦田航拍, 麦浪起伏, 田垄笔直延伸. 高位日光, 影子短而清楚. Dark cinematic grade, deep shadows, muted warm highlights, macro or aerial perspective, natural phenology of 立夏 (May 05). Natural texture, deep edge shadows, crisp center. 从表心沿一条田垄线伸向立夏刻度. The single dominant natural linear feature starts precisely at frame center, extends toward 6 o'clock straight for 45% of picture width. Keep the point of contact unobstructed. Physically correct overlaps. No graphic lines, clock, text, signs, watermark, border or collage."
+    },
+    {
+      "term": "小满",
+      "date": "2026-05-21",
+      "longitude": 60,
+      "title": "蒜薹挺立",
+      "kind": "生态",
+      "scene": "杞县蒜田里蒜薹挺立, 蒜苗青青, 田间垄沟整齐",
+      "line": "从表心一根蒜薹挺立指向小满刻度",
+      "source": "https://finance.sina.cn/2026-01-13/detail-inhhcxix4936329.d.html",
+      "fx": "none",
+      "file": "07.png",
+      "panel": "full",
+      "axis": [
+        0.42,
+        0.55,
+        0.58,
+        0.12
+      ],
+      "aim": "measured phi=-70deg: 蒜薹由植株向上微右弯, 基部植株",
+      "zoom": 1.0,
+      "flip": false,
+      "_axis_note": "蒜薹由植株向上微右弯, 基部植株",
+      "beam": [
+        120,
+        230,
+        140
+      ],
+      "light": {
+        "elevation": 74.8,
+        "azimuth": 162.5,
+        "cue": "高位日光, 影子短而清楚",
+        "tone": [
+          1,
+          1.01,
+          1.01
+        ],
+        "beam": [
+          120,
+          230,
+          140
+        ]
+      },
+      "angle": 210,
+      "season": "夏",
+      "period": "05-21",
+      "moment": "08:29",
+      "prompt": "Create a square fine-art documentary photograph of 开封. 杞县蒜田里蒜薹挺立, 蒜苗青青, 田间垄沟整齐. 高位日光, 影子短而清楚. Dark cinematic grade, deep shadows, muted warm highlights, macro or aerial perspective, natural phenology of 小满 (May 21). Natural texture, deep edge shadows, crisp center. 从表心一根蒜薹挺立指向小满刻度. The single dominant natural linear feature starts precisely at frame center, extends toward 7 o'clock straight for 45% of picture width. Keep the point of contact unobstructed. Physically correct overlaps. No graphic lines, clock, text, signs, watermark, border or collage."
+    },
+    {
+      "term": "芒种",
+      "date": "2026-06-05",
+      "longitude": 75,
+      "title": "潘杨荷花",
+      "kind": "生态",
+      "scene": "龙亭潘杨湖荷花初放, 粉色花苞立于碧绿荷叶之上",
+      "line": "从表心一朵荷花的花茎伸向芒种刻度",
+      "source": "https://www.lvyoubiji.com/lvyoujingdian/1191.html",
+      "fx": "water",
+      "file": "08.png",
+      "panel": "full",
+      "axis": [
+        0.42,
+        0.48,
+        0.8,
+        0.74
+      ],
+      "aim": "measured phi=35deg: 荷花茎由花朵斜向右下",
+      "zoom": 1.0,
+      "flip": false,
+      "_axis_note": "荷花茎由花朵斜向右下",
+      "beam": [
+        150,
+        230,
+        220
+      ],
+      "light": {
+        "elevation": 76.9,
+        "azimuth": 157.9,
+        "cue": "高位日光, 影子短而清楚",
+        "tone": [
+          1,
+          1.01,
+          1.01
+        ],
+        "beam": [
+          150,
+          230,
+          220
+        ]
+      },
+      "angle": 240,
+      "season": "夏",
+      "period": "06-05",
+      "moment": "23:37",
+      "prompt": "Create a square fine-art documentary photograph of 开封. 龙亭潘杨湖荷花初放, 粉色花苞立于碧绿荷叶之上. 高位日光, 影子短而清楚. Dark cinematic grade, deep shadows, muted warm highlights, macro or aerial perspective, natural phenology of 芒种 (June 05). Natural texture, deep edge shadows, crisp center. 从表心一朵荷花的花茎伸向芒种刻度. The single dominant natural linear feature starts precisely at frame center, extends toward 8 o'clock straight for 45% of picture width. Keep the point of contact unobstructed. Physically correct overlaps. No graphic lines, clock, text, signs, watermark, border or collage."
+    },
+    {
+      "term": "夏至",
+      "date": "2026-06-21",
+      "longitude": 90,
+      "title": "万岁铁花",
+      "kind": "表演",
+      "scene": "万岁山武侠城打铁花, 匠人将1600度铁水抛向夜空, 金红火花如雨",
+      "line": "从表心一道铁水抛洒的火线射向夏至刻度",
+      "source": "https://i.ifeng.com/c/8qmoVrGaAtq",
+      "fx": "none",
+      "file": "09.png",
+      "panel": "full",
+      "axis": [
+        0.42,
+        0.47,
+        0.79,
+        0.74
+      ],
+      "aim": "measured phi=36deg: 铁水火线由艺人双手喷向右下",
+      "zoom": 1.0,
+      "flip": false,
+      "_axis_note": "铁水火线由艺人双手喷向右下",
+      "beam": [
+        60,
+        165,
+        255
+      ],
+      "light": {
+        "elevation": 77.5,
+        "azimuth": 153.2,
+        "cue": "高位日光, 影子短而清楚",
+        "tone": [
+          1,
+          1.01,
+          1.01
+        ],
+        "beam": [
+          60,
+          165,
+          255
+        ]
+      },
+      "angle": 270,
+      "season": "夏",
+      "period": "06-21",
+      "moment": "16:20",
+      "prompt": "Create a square fine-art documentary photograph of 开封. 万岁山武侠城打铁花, 匠人将1600度铁水抛向夜空, 金红火花如雨. 高位日光, 影子短而清楚. Dark cinematic grade, deep shadows, muted warm highlights, macro or aerial perspective, natural phenology of 夏至 (June 21). Natural texture, deep edge shadows, crisp center. 从表心一道铁水抛洒的火线射向夏至刻度. The single dominant natural linear feature starts precisely at frame center, extends toward 9 o'clock straight for 45% of picture width. Keep the point of contact unobstructed. Physically correct overlaps. No graphic lines, clock, text, signs, watermark, border or collage."
+    },
+    {
+      "term": "小暑",
+      "date": "2026-07-07",
+      "longitude": 105,
+      "title": "汴梁西瓜",
+      "kind": "美食",
+      "scene": "开封沙瓤西瓜切开, 红瓤黑籽汁水丰盈, 瓜藤蜿蜒",
+      "line": "从表心一条西瓜藤蔓蜿蜒指向小暑刻度",
+      "source": "https://m.v8383.com/d/202607/t20260709_7003408.html",
+      "fx": "none",
+      "file": "10.png",
+      "panel": "full",
+      "axis": [
+        0.4,
+        0.45,
+        0.77,
+        0.72
+      ],
+      "aim": "measured phi=36deg: 西瓜藤由瓜蒂斜向右下",
+      "zoom": 1.0,
+      "flip": false,
+      "_axis_note": "西瓜藤由瓜蒂斜向右下",
+      "beam": [
+        110,
+        220,
+        160
+      ],
+      "light": {
+        "elevation": 76.4,
+        "azimuth": 151.8,
+        "cue": "高位日光, 影子短而清楚",
+        "tone": [
+          1,
+          1.01,
+          1.01
+        ],
+        "beam": [
+          110,
+          220,
+          160
+        ]
+      },
+      "angle": 300,
+      "season": "夏",
+      "period": "07-07",
+      "moment": "09:49",
+      "prompt": "Create a square fine-art documentary photograph of 开封. 开封沙瓤西瓜切开, 红瓤黑籽汁水丰盈, 瓜藤蜿蜒. 高位日光, 影子短而清楚. Dark cinematic grade, deep shadows, muted warm highlights, macro or aerial perspective, natural phenology of 小暑 (July 07). Natural texture, deep edge shadows, crisp center. 从表心一条西瓜藤蔓蜿蜒指向小暑刻度. The single dominant natural linear feature starts precisely at frame center, extends toward 10 o'clock straight for 45% of picture width. Keep the point of contact unobstructed. Physically correct overlaps. No graphic lines, clock, text, signs, watermark, border or collage."
+    },
+    {
+      "term": "大暑",
+      "date": "2026-07-23",
+      "longitude": 120,
+      "title": "鼓楼夜市",
+      "kind": "街巷",
+      "scene": "开封鼓楼夜市灯火通明, 炒凉粉摊前热气腾腾, 食客熙攘",
+      "line": "从表心一双筷子挑起一缕凉粉, 筷身为主轴",
+      "source": "https://www.gulou.gov.cn/kfsglqwz/c00202/pc/content/content_1935255435885350912.html",
+      "fx": "steam",
+      "file": "11.png",
+      "panel": "full",
+      "axis": [
+        0.45,
+        0.48,
+        0.87,
+        0.67
+      ],
+      "aim": "measured phi=25deg: 筷子由凉粉斜向右下手端",
+      "zoom": 1.0,
+      "flip": false,
+      "_axis_note": "筷子由凉粉斜向右下手端",
+      "beam": [
+        245,
+        245,
+        245
+      ],
+      "light": {
+        "elevation": 73.9,
+        "azimuth": 154.4,
+        "cue": "高位日光, 影子短而清楚",
+        "tone": [
+          1,
+          1.01,
+          1.01
+        ],
+        "beam": [
+          245,
+          245,
+          245
+        ]
+      },
+      "angle": 330,
+      "season": "夏",
+      "period": "07-23",
+      "moment": "03:13",
+      "prompt": "Create a square fine-art documentary photograph of 开封. 开封鼓楼夜市灯火通明, 炒凉粉摊前热气腾腾, 食客熙攘. 高位日光, 影子短而清楚. Dark cinematic grade, deep shadows, muted warm highlights, macro or aerial perspective, natural phenology of 大暑 (July 23). Natural texture, deep edge shadows, crisp center. 从表心一双筷子挑起一缕凉粉, 筷身为主轴. The single dominant natural linear feature starts precisely at frame center, extends toward 11 o'clock straight for 45% of picture width. Keep the point of contact unobstructed. Physically correct overlaps. No graphic lines, clock, text, signs, watermark, border or collage."
+    },
+    {
+      "term": "立秋",
+      "date": "2026-08-07",
+      "longitude": 135,
+      "title": "鲤鱼焙面",
+      "kind": "美食",
+      "scene": "开封鲤鱼焙面, 糖醋黄河鲤鱼色泽枣红, 焙面细如发丝蓬松酥脆",
+      "line": "从表心一条鲤鱼的身体伸向立秋刻度",
+      "source": "https://www.gulou.gov.cn/kfsglqwz/c00202/pc/content/content_1935255435885350912.html",
+      "fx": "none",
+      "file": "12.png",
+      "panel": "full",
+      "axis": [
+        0.45,
+        0.55,
+        0.45,
+        0.09
+      ],
+      "aim": "measured phi=-90deg: 鲤鱼身竖直, 头朝上, 基部鱼身中部",
+      "zoom": 1.0,
+      "flip": false,
+      "_axis_note": "鲤鱼身竖直, 头朝上, 基部鱼身中部",
+      "beam": [
+        90,
+        200,
+        255
+      ],
+      "light": {
+        "elevation": 70.5,
+        "azimuth": 159.0,
+        "cue": "高位日光, 影子短而清楚",
+        "tone": [
+          1,
+          1.01,
+          1.01
+        ],
+        "beam": [
+          90,
+          200,
+          255
+        ]
+      },
+      "angle": 0,
+      "season": "秋",
+      "period": "08-07",
+      "moment": "19:40",
+      "prompt": "Create a square fine-art documentary photograph of 开封. 开封鲤鱼焙面, 糖醋黄河鲤鱼色泽枣红, 焙面细如发丝蓬松酥脆. 高位日光, 影子短而清楚. Dark cinematic grade, deep shadows, muted warm highlights, macro or aerial perspective, natural phenology of 立秋 (August 07). Natural texture, deep edge shadows, crisp center. 从表心一条鲤鱼的身体伸向立秋刻度. The single dominant natural linear feature starts precisely at frame center, extends toward 12 o'clock straight for 45% of picture width. Keep the point of contact unobstructed. Physically correct overlaps. No graphic lines, clock, text, signs, watermark, border or collage."
+    },
+    {
+      "term": "处暑",
+      "date": "2026-08-23",
+      "longitude": 150,
+      "title": "御河游船",
+      "kind": "交通",
+      "scene": "大宋御河游船缓行, 船身划开碧水, 身后一道航迹",
+      "line": "从表心沿游船身后一道航迹伸向处暑刻度",
+      "source": "https://www.lvyoubiji.com/lvyoujingdian/1191.html",
+      "fx": "wake",
+      "file": "13.png",
+      "panel": "full",
+      "axis": [
+        0.44,
+        0.46,
+        0.11,
+        0.79
+      ],
+      "aim": "measured phi=135deg: 船尾航迹由船身向左下拖出",
+      "zoom": 1.0,
+      "flip": false,
+      "_axis_note": "船尾航迹由船身向左下拖出",
+      "beam": [
+        235,
+        240,
+        250
+      ],
+      "light": {
+        "elevation": 65.9,
+        "azimuth": 164.5,
+        "cue": "高位日光, 影子短而清楚",
+        "tone": [
+          1,
+          1.01,
+          1.01
+        ],
+        "beam": [
+          235,
+          240,
+          250
+        ]
+      },
+      "angle": 30,
+      "season": "秋",
+      "period": "08-23",
+      "moment": "10:22",
+      "prompt": "Create a square fine-art documentary photograph of 开封. 大宋御河游船缓行, 船身划开碧水, 身后一道航迹. 高位日光, 影子短而清楚. Dark cinematic grade, deep shadows, muted warm highlights, macro or aerial perspective, natural phenology of 处暑 (August 23). Natural texture, deep edge shadows, crisp center. 从表心沿游船身后一道航迹伸向处暑刻度. The single dominant natural linear feature starts precisely at frame center, extends toward 1 o'clock straight for 45% of picture width. Keep the point of contact unobstructed. Physically correct overlaps. No graphic lines, clock, text, signs, watermark, border or collage."
+    },
+    {
+      "term": "白露",
+      "date": "2026-09-07",
+      "longitude": 165,
+      "title": "汴绣金针",
+      "kind": "技艺",
+      "scene": "汴绣绣绷上针线细密, 一枚绣针引着金线穿过绸面",
+      "line": "从表心一枚绣针引着绣线伸向白露刻度",
+      "source": "https://visitcn.com.cn/zh/provinces/henan/kaifeng/topics",
+      "fx": "none",
+      "file": "14.png",
+      "panel": "full",
+      "axis": [
+        0.45,
+        0.55,
+        0.78,
+        0.22
+      ],
+      "aim": "measured phi=-45deg: 绣针金线由线团斜向右上针尖",
+      "zoom": 1.0,
+      "flip": false,
+      "_axis_note": "绣针金线由线团斜向右上针尖",
+      "beam": [
+        170,
+        220,
+        250
+      ],
+      "light": {
+        "elevation": 60.9,
+        "azimuth": 169.3,
+        "cue": "高位日光, 影子短而清楚",
+        "tone": [
+          1,
+          1.01,
+          1.01
+        ],
+        "beam": [
+          170,
+          220,
+          250
+        ]
+      },
+      "angle": 60,
+      "season": "秋",
+      "period": "09-07",
+      "moment": "22:41",
+      "prompt": "Create a square fine-art documentary photograph of 开封. 汴绣绣绷上针线细密, 一枚绣针引着金线穿过绸面. 高位日光, 影子短而清楚. Dark cinematic grade, deep shadows, muted warm highlights, macro or aerial perspective, natural phenology of 白露 (September 07). Natural texture, deep edge shadows, crisp center. 从表心一枚绣针引着绣线伸向白露刻度. The single dominant natural linear feature starts precisely at frame center, extends toward 2 o'clock straight for 45% of picture width. Keep the point of contact unobstructed. Physically correct overlaps. No graphic lines, clock, text, signs, watermark, border or collage."
+    },
+    {
+      "term": "秋分",
+      "date": "2026-09-23",
+      "longitude": 180,
+      "title": "铁塔秋色",
+      "kind": "地标",
+      "scene": "开封铁塔褐色琉璃砖塔身, 八角十三层, 秋日斜阳下塔影修长",
+      "line": "从表心沿铁塔塔身伸向秋分刻度",
+      "source": "https://visitcn.com.cn/zh/provinces/henan/kaifeng/things-to-do",
+      "fx": "none",
+      "file": "15.png",
+      "panel": "full",
+      "axis": [
+        0.47,
+        0.5,
+        0.47,
+        0.04
+      ],
+      "aim": "measured phi=-90deg: 铁塔身竖直, 塔刹朝上, 基部塔身中部",
+      "zoom": 1.0,
+      "flip": false,
+      "_axis_note": "铁塔身竖直, 塔刹朝上, 基部塔身中部",
+      "beam": [
+        80,
+        180,
+        250
+      ],
+      "light": {
+        "elevation": 55.0,
+        "azimuth": 173.3,
+        "cue": "高位日光, 影子短而清楚",
+        "tone": [
+          1,
+          1.01,
+          1.01
+        ],
+        "beam": [
+          80,
+          180,
+          250
+        ]
+      },
+      "angle": 90,
+      "season": "秋",
+      "period": "09-23",
+      "moment": "08:09",
+      "prompt": "Create a square fine-art documentary photograph of 开封. 开封铁塔褐色琉璃砖塔身, 八角十三层, 秋日斜阳下塔影修长. 高位日光, 影子短而清楚. Dark cinematic grade, deep shadows, muted warm highlights, macro or aerial perspective, natural phenology of 秋分 (September 23). Natural texture, deep edge shadows, crisp center. 从表心沿铁塔塔身伸向秋分刻度. The single dominant natural linear feature starts precisely at frame center, extends toward 3 o'clock straight for 45% of picture width. Keep the point of contact unobstructed. Physically correct overlaps. No graphic lines, clock, text, signs, watermark, border or collage."
+    },
+    {
+      "term": "寒露",
+      "date": "2026-10-08",
+      "longitude": 195,
+      "title": "龙亭金菊",
+      "kind": "生态",
+      "scene": "龙亭菊花文化节金菊盛放, 花瓣层叠, 菊丛如海",
+      "line": "从表心一株金菊的花茎伸向寒露刻度",
+      "source": "https://news.cri.cn/2025-10-24/a81cad3e-507e-3e30-4917-b721d2cd9aed.html",
+      "fx": "none",
+      "file": "16.png",
+      "panel": "full",
+      "axis": [
+        0.42,
+        0.48,
+        0.08,
+        0.79
+      ],
+      "aim": "measured phi=138deg: 菊花茎由花朵斜向左下",
+      "zoom": 1.0,
+      "flip": false,
+      "_axis_note": "菊花茎由花朵斜向左下",
+      "beam": [
+        100,
+        215,
+        255
+      ],
+      "light": {
+        "elevation": 49.3,
+        "azimuth": 176.0,
+        "cue": "高位日光, 影子短而清楚",
+        "tone": [
+          1,
+          1.01,
+          1.01
+        ],
+        "beam": [
+          100,
+          215,
+          255
+        ]
+      },
+      "angle": 120,
+      "season": "秋",
+      "period": "10-08",
+      "moment": "14:30",
+      "prompt": "Create a square fine-art documentary photograph of 开封. 龙亭菊花文化节金菊盛放, 花瓣层叠, 菊丛如海. 高位日光, 影子短而清楚. Dark cinematic grade, deep shadows, muted warm highlights, macro or aerial perspective, natural phenology of 寒露 (October 08). Natural texture, deep edge shadows, crisp center. 从表心一株金菊的花茎伸向寒露刻度. The single dominant natural linear feature starts precisely at frame center, extends toward 4 o'clock straight for 45% of picture width. Keep the point of contact unobstructed. Physically correct overlaps. No graphic lines, clock, text, signs, watermark, border or collage."
+    },
+    {
+      "term": "霜降",
+      "date": "2026-10-23",
+      "longitude": 210,
+      "title": "城墙落叶",
+      "kind": "生态",
+      "scene": "开封古城墙下秋叶飘落, 一片银杏叶落在青石板上",
+      "line": "从表心一片银杏落叶的叶柄指向霜降刻度",
+      "source": "https://www.lvyoubiji.com/lvyoujingdian/1191.html",
+      "fx": "none",
+      "file": "17.png",
+      "panel": "full",
+      "axis": [
+        0.5,
+        0.55,
+        0.13,
+        0.83
+      ],
+      "aim": "measured phi=143deg: 银杏叶柄由叶身斜向左下",
+      "zoom": 1.0,
+      "flip": false,
+      "_axis_note": "银杏叶柄由叶身斜向左下",
+      "beam": [
+        90,
+        205,
+        255
+      ],
+      "light": {
+        "elevation": 43.8,
+        "azimuth": 177.6,
+        "cue": "高位日光, 影子短而清楚",
+        "tone": [
+          1,
+          1.01,
+          1.01
+        ],
+        "beam": [
+          90,
+          205,
+          255
+        ]
+      },
+      "angle": 150,
+      "season": "秋",
+      "period": "10-23",
+      "moment": "17:40",
+      "prompt": "Create a square fine-art documentary photograph of 开封. 开封古城墙下秋叶飘落, 一片银杏叶落在青石板上. 高位日光, 影子短而清楚. Dark cinematic grade, deep shadows, muted warm highlights, macro or aerial perspective, natural phenology of 霜降 (October 23). Natural texture, deep edge shadows, crisp center. 从表心一片银杏落叶的叶柄指向霜降刻度. The single dominant natural linear feature starts precisely at frame center, extends toward 5 o'clock straight for 45% of picture width. Keep the point of contact unobstructed. Physically correct overlaps. No graphic lines, clock, text, signs, watermark, border or collage."
+    },
+    {
+      "term": "立冬",
+      "date": "2026-11-07",
+      "longitude": 225,
+      "title": "桶子鸡香",
+      "kind": "美食",
+      "scene": "开封桶子鸡色泽鲜黄, 咸香嫩脆, 刚出锅热气未散",
+      "line": "从表心一只鸡腿伸向立冬刻度",
+      "source": "https://www.gulou.gov.cn/kfsglqwz/c00202/pc/content/content_1935255435885350912.html",
+      "fx": "steam",
+      "file": "18.png",
+      "panel": "full",
+      "axis": [
+        0.45,
+        0.5,
+        0.01,
+        0.5
+      ],
+      "aim": "measured phi=180deg: 鸡腿由鸡身水平向左",
+      "zoom": 1.0,
+      "flip": false,
+      "_axis_note": "鸡腿由鸡身水平向左",
+      "beam": [
+        180,
+        220,
+        250
+      ],
+      "light": {
+        "elevation": 38.9,
+        "azimuth": 178.0,
+        "cue": "高位日光, 影子短而清楚",
+        "tone": [
+          1,
+          1.01,
+          1.01
+        ],
+        "beam": [
+          180,
+          220,
+          250
+        ]
+      },
+      "angle": 180,
+      "season": "冬",
+      "period": "11-07",
+      "moment": "17:51",
+      "prompt": "Create a square fine-art documentary photograph of 开封. 开封桶子鸡色泽鲜黄, 咸香嫩脆, 刚出锅热气未散. 高位日光, 影子短而清楚. Dark cinematic grade, deep shadows, muted warm highlights, macro or aerial perspective, natural phenology of 立冬 (November 07). Natural texture, deep edge shadows, crisp center. 从表心一只鸡腿伸向立冬刻度. The single dominant natural linear feature starts precisely at frame center, extends toward 6 o'clock straight for 45% of picture width. Keep the point of contact unobstructed. Physically correct overlaps. No graphic lines, clock, text, signs, watermark, border or collage."
+    },
+    {
+      "term": "小雪",
+      "date": "2026-11-22",
+      "longitude": 240,
+      "title": "羊肉暖汤",
+      "kind": "美食",
+      "scene": "开封羊肉汤滚烫鲜美, 碗中热气袅袅, 汤面浮着葱花",
+      "line": "从表心一把汤勺的勺柄伸向小雪刻度",
+      "source": "https://www.gulou.gov.cn/kfsglqwz/c00202/pc/content/content_1935255435885350912.html",
+      "fx": "steam",
+      "file": "19.png",
+      "panel": "full",
+      "axis": [
+        0.45,
+        0.5,
+        0.03,
+        0.32
+      ],
+      "aim": "measured phi=-157deg: 汤勺柄由碗心斜向左上",
+      "zoom": 1.0,
+      "flip": false,
+      "_axis_note": "汤勺柄由碗心斜向左上",
+      "beam": [
+        230,
+        235,
+        245
+      ],
+      "light": {
+        "elevation": 35.1,
+        "azimuth": 177.5,
+        "cue": "高位日光, 影子短而清楚",
+        "tone": [
+          1,
+          1.01,
+          1.01
+        ],
+        "beam": [
+          230,
+          235,
+          245
+        ]
+      },
+      "angle": 210,
+      "season": "冬",
+      "period": "11-22",
+      "moment": "15:23",
+      "prompt": "Create a square fine-art documentary photograph of 开封. 开封羊肉汤滚烫鲜美, 碗中热气袅袅, 汤面浮着葱花. 高位日光, 影子短而清楚. Dark cinematic grade, deep shadows, muted warm highlights, macro or aerial perspective, natural phenology of 小雪 (November 22). Natural texture, deep edge shadows, crisp center. 从表心一把汤勺的勺柄伸向小雪刻度. The single dominant natural linear feature starts precisely at frame center, extends toward 7 o'clock straight for 45% of picture width. Keep the point of contact unobstructed. Physically correct overlaps. No graphic lines, clock, text, signs, watermark, border or collage."
+    },
+    {
+      "term": "大雪",
+      "date": "2026-12-07",
+      "longitude": 255,
+      "title": "龙亭飞雪",
+      "kind": "地标",
+      "scene": "龙亭大殿雪后银装, 72级台阶覆雪, 红墙金顶映着白雪",
+      "line": "从表心沿龙亭大殿中轴台阶线伸向大雪刻度",
+      "source": "https://visitcn.com.cn/zh/provinces/henan/kaifeng/things-to-do",
+      "fx": "none",
+      "file": "20.png",
+      "panel": "full",
+      "axis": [
+        0.42,
+        0.56,
+        0.63,
+        0.97
+      ],
+      "aim": "measured phi=63deg: 大殿台阶中轴由上向下斜向右下",
+      "zoom": 1.0,
+      "flip": false,
+      "_axis_note": "大殿台阶中轴由上向下斜向右下",
+      "beam": [
+        250,
+        245,
+        240
+      ],
+      "light": {
+        "elevation": 32.5,
+        "azimuth": 176.1,
+        "cue": "清晨斜光, 通透柔亮",
+        "tone": [
+          0.95,
+          1,
+          1.045
+        ],
+        "beam": [
+          250,
+          245,
+          240
+        ]
+      },
+      "angle": 240,
+      "season": "冬",
+      "period": "12-07",
+      "moment": "10:49",
+      "prompt": "Create a square fine-art documentary photograph of 开封. 龙亭大殿雪后银装, 72级台阶覆雪, 红墙金顶映着白雪. 清晨斜光, 通透柔亮. Dark cinematic grade, deep shadows, muted warm highlights, macro or aerial perspective, natural phenology of 大雪 (December 07). Natural texture, deep edge shadows, crisp center. 从表心沿龙亭大殿中轴台阶线伸向大雪刻度. The single dominant natural linear feature starts precisely at frame center, extends toward 8 o'clock straight for 45% of picture width. Keep the point of contact unobstructed. Physically correct overlaps. No graphic lines, clock, text, signs, watermark, border or collage."
+    },
+    {
+      "term": "冬至",
+      "date": "2026-12-22",
+      "longitude": 270,
+      "title": "冬至饺子",
+      "kind": "生活",
+      "scene": "冬至家家吃饺子, 白胖饺子刚出锅, 筷子夹起一只冒着热气",
+      "line": "从表心一双筷子夹起一只饺子, 筷身为主轴",
+      "source": "https://www.gulou.gov.cn/kfsglqwz/c00202/pc/content/content_1935255435885350912.html",
+      "fx": "steam",
+      "file": "21.png",
+      "panel": "full",
+      "axis": [
+        0.38,
+        0.42,
+        0.06,
+        0.09
+      ],
+      "aim": "measured phi=-134deg: 筷子由饺子斜向左上",
+      "zoom": 1.0,
+      "flip": false,
+      "_axis_note": "筷子由饺子斜向左上",
+      "beam": [
+        200,
+        225,
+        250
+      ],
+      "light": {
+        "elevation": 31.6,
+        "azimuth": 174.3,
+        "cue": "清晨斜光, 通透柔亮",
+        "tone": [
+          0.95,
+          1,
+          1.045
+        ],
+        "beam": [
+          200,
+          225,
+          250
+        ]
+      },
+      "angle": 270,
+      "season": "冬",
+      "period": "12-22",
+      "moment": "04:49",
+      "prompt": "Create a square fine-art documentary photograph of 开封. 冬至家家吃饺子, 白胖饺子刚出锅, 筷子夹起一只冒着热气. 清晨斜光, 通透柔亮. Dark cinematic grade, deep shadows, muted warm highlights, macro or aerial perspective, natural phenology of 冬至 (December 22). Natural texture, deep edge shadows, crisp center. 从表心一双筷子夹起一只饺子, 筷身为主轴. The single dominant natural linear feature starts precisely at frame center, extends toward 9 o'clock straight for 45% of picture width. Keep the point of contact unobstructed. Physically correct overlaps. No graphic lines, clock, text, signs, watermark, border or collage."
+    },
+    {
+      "term": "小寒",
+      "date": "2027-01-05",
+      "longitude": 285,
+      "title": "杏仁香茶",
+      "kind": "美食",
+      "scene": "开封夜市宫廷杏仁茶, 龙凤铜壶倾出热茶, 杏仁花生芝麻点缀",
+      "line": "从表心铜壶嘴倾出的一道茶线伸向小寒刻度",
+      "source": "https://www.gulou.gov.cn/kfsglqwz/c00202/pc/content/content_1935255435885350912.html",
+      "fx": "steam",
+      "file": "22.png",
+      "panel": "full",
+      "axis": [
+        0.42,
+        0.52,
+        0.09,
+        0.19
+      ],
+      "aim": "measured phi=-135deg: 茶线由壶嘴斜向左上茶碗",
+      "zoom": 1.0,
+      "flip": false,
+      "_axis_note": "茶线由壶嘴斜向左上茶碗",
+      "beam": [
+        120,
+        200,
+        250
+      ],
+      "light": {
+        "elevation": 32.2,
+        "azimuth": 172.4,
+        "cue": "清晨斜光, 通透柔亮",
+        "tone": [
+          0.95,
+          1,
+          1.045
+        ],
+        "beam": [
+          120,
+          200,
+          250
+        ]
+      },
+      "angle": 300,
+      "season": "冬",
+      "period": "01-05",
+      "moment": "22:06",
+      "prompt": "Create a square fine-art documentary photograph of 开封. 开封夜市宫廷杏仁茶, 龙凤铜壶倾出热茶, 杏仁花生芝麻点缀. 清晨斜光, 通透柔亮. Dark cinematic grade, deep shadows, muted warm highlights, macro or aerial perspective, natural phenology of 小寒 (January 05). Natural texture, deep edge shadows, crisp center. 从表心铜壶嘴倾出的一道茶线伸向小寒刻度. The single dominant natural linear feature starts precisely at frame center, extends toward 10 o'clock straight for 45% of picture width. Keep the point of contact unobstructed. Physically correct overlaps. No graphic lines, clock, text, signs, watermark, border or collage."
+    },
+    {
+      "term": "大寒",
+      "date": "2027-01-20",
+      "longitude": 300,
+      "title": "木版年画",
+      "kind": "技艺",
+      "scene": "朱仙镇木版年画作坊, 匠人刻版印制门神年画, 线条粗犷色彩艳丽",
+      "line": "从表心刻刀在木版上刻出的一道刀锋线伸向大寒刻度",
+      "source": "https://visitcn.com.cn/zh/provinces/henan/kaifeng/topics",
+      "fx": "none",
+      "file": "23.png",
+      "panel": "full",
+      "axis": [
+        0.3,
+        0.4,
+        0.65,
+        0.7
+      ],
+      "aim": "measured phi=41deg: 刻刀刀锋线由刀尖斜向右下",
+      "zoom": 1.0,
+      "flip": false,
+      "_axis_note": "刻刀刀锋线由刀尖斜向右下",
+      "beam": [
+        240,
+        240,
+        245
+      ],
+      "light": {
+        "elevation": 34.5,
+        "azimuth": 170.4,
+        "cue": "高位日光, 影子短而清楚",
+        "tone": [
+          1,
+          1.01,
+          1.01
+        ],
+        "beam": [
+          240,
+          240,
+          245
+        ]
+      },
+      "angle": 330,
+      "season": "冬",
+      "period": "01-20",
+      "moment": "15:29",
+      "prompt": "Create a square fine-art documentary photograph of 开封. 朱仙镇木版年画作坊, 匠人刻版印制门神年画, 线条粗犷色彩艳丽. 高位日光, 影子短而清楚. Dark cinematic grade, deep shadows, muted warm highlights, macro or aerial perspective, natural phenology of 大寒 (January 20). Natural texture, deep edge shadows, crisp center. 从表心刻刀在木版上刻出的一道刀锋线伸向大寒刻度. The single dominant natural linear feature starts precisely at frame center, extends toward 11 o'clock straight for 45% of picture width. Keep the point of contact unobstructed. Physically correct overlaps. No graphic lines, clock, text, signs, watermark, border or collage."
+    }
+  ],
+  "cuts": [
+    0,
+    27,
+    54,
+    81,
+    108,
+    135,
+    162,
+    189,
+    216,
+    243,
+    270,
+    297,
+    324,
+    351,
+    378,
+    405,
+    432,
+    459,
+    486,
+    513,
+    540,
+    567,
+    594,
+    621,
+    648
+  ]
+}
