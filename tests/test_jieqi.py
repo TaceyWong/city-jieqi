@@ -4,8 +4,8 @@ from pathlib import Path
 
 import numpy as np
 
-from scripts.plan import (PACE, beam_envelope, beam_strokes, cut_brightness,
-                          default_cuts, hold_frame, longitudes,
+from scripts.plan import (PACE, beam_envelope, beam_strokes, caption_term,
+                          cut_brightness, default_cuts, hold_frame, longitudes,
                           needle_angle, prepare, term_dates, terms)
 from scripts.beats import check_kick_grid, suggest_cuts
 from scripts.compose_music import BAR_SECONDS, FAST_KICKS
@@ -276,6 +276,26 @@ class JieqiTest(unittest.TestCase):
         self.assertEqual(cut_brightness(48, "slow")[0], 0)
         self.assertEqual(cut_brightness(59, "slow"), (1, 1.0))
 
+    def test_caption_switches_with_scene_cut(self):
+        # 左侧文案(标题 + 日期)必须与场景暗切同步: 快扫窗口中点
+        # (u=0.5, cut_brightness 切到下一节的那一帧)起文案就切到
+        # 下一节, 不能等到下一节首帧; 标题、日期同属一张 tile, 一起切
+        for pace in ("fast", "slow"):
+            fpt = PACE[pace]["frames_per_term"]
+            for k in range(24):
+                for f in range(fpt):
+                    scene_k = k if k == 23 else k + cut_brightness(f, pace)[0]
+                    self.assertEqual(caption_term(k, f, pace), scene_k,
+                                     f"{pace} 第 {k} 节第 {f} 帧: 文案 "
+                                     f"{caption_term(k, f, pace)} != 场景 {scene_k}")
+        # 关键帧: 扫前最后一帧仍是旧节, 扫中第一帧已是新节
+        self.assertEqual(caption_term(0, 21, "fast"), 0)
+        self.assertEqual(caption_term(0, 22, "fast"), 1)
+        self.assertEqual(caption_term(11, 22, "fast"), 12)
+        self.assertEqual(caption_term(23, 26, "fast"), 23)
+        self.assertEqual(caption_term(5, 49, "slow"), 5)
+        self.assertEqual(caption_term(5, 50, "slow"), 6)
+
     def test_beam_strokes(self):
         # 停顿段只有主束; 快扫段主束 + 3 道残影, 在主束后方 8/16/24 度、
         # 透明度 0.5/0.3/0.15, 形成扇形拖尾
@@ -390,6 +410,66 @@ class JieqiTest(unittest.TestCase):
                                    f"第 {k} 节光束色差 {np.mean(diffs):.1f}")
                 self.assertGreater(float(np.mean(brights)), 150.0,
                                    f"第 {k} 节光束亮度 {np.mean(brights):.1f}")
+        finally:
+            shutil.rmtree(tmp, ignore_errors=True)
+
+    def test_caption_term_in_rendered_frame(self):
+        # 渲染级: 扫中帧(inspect 第 3 格, 快扫窗口内已过中点)的左侧
+        # 文案已是新节, 与下一节静止帧的文案一致, 与本节静止帧不同.
+        import importlib.util
+        import json
+        import os
+        import shutil
+        import subprocess
+        import sys
+        import tempfile
+        from PIL import Image
+        if importlib.util.find_spec("cv2") is None:
+            self.skipTest("need opencv for frame analysis")
+        import cv2
+        root = Path(__file__).resolve().parent.parent
+        tmp = tempfile.mkdtemp(prefix="jieqi-caption-")
+        try:
+            for k in range(24):
+                Image.new("RGB", (480, 480), (25, 25, 25)).save(
+                    os.path.join(tmp, f"{k:02}.png"))
+            plan = make_plan()
+            prepared = prepare(plan)
+            with open(os.path.join(tmp, "city.json"), "w", encoding="utf8") as f:
+                json.dump(plan, f, ensure_ascii=False, indent=2)
+            with open(os.path.join(tmp, "board.json"), "w", encoding="utf8") as f:
+                json.dump(prepared, f, ensure_ascii=False, indent=2)
+            for name in ("render.py", "plan.py"):
+                shutil.copy(root / "scripts" / name, os.path.join(tmp, name))
+            for k in (0, 1):
+                subprocess.run(
+                    [sys.executable, "render.py", "inspect", str(k)],
+                    cwd=tmp, check=True, capture_output=True, timeout=600,
+                )
+
+            def caption_mask(path, tile):
+                # 左侧文案区(标题 + 日期): tile 在帧内 y 235 起, 标题在帧
+                # y 447..579、日期在帧 y ~678, 半分辨率格内取 y 210..360,
+                # x 40..210; 文案字亮、底暗, 二值化后比对字形
+                img = cv2.imread(path, cv2.IMREAD_GRAYSCALE).astype("f")
+                region = img[tile * 540 + 210:tile * 540 + 360, 40:210]
+                return (region > 120).astype("f")
+
+            sweep = caption_mask(os.path.join(tmp, "inspect-00.jpg"), 2)
+            next_hold = caption_mask(os.path.join(tmp, "inspect-01.jpg"), 0)
+            # 对照用本节中点帧(第 2 格, 停顿段内、淡入已完成), 不用第 1 格
+            # (片头淡入中, 文案亮度只有一半, 二值化会丢字)
+            prev_hold = caption_mask(os.path.join(tmp, "inspect-00.jpg"), 1)
+            def norm_diff(a, b):
+                # 亮部并集归一化的字形差异: 同节只剩描边误差, 不同节接近 1
+                union = float(np.mean((a + b) > 0))
+                return float(np.mean(np.abs(a - b))) / union
+            same = norm_diff(sweep, next_hold)
+            diff = norm_diff(prev_hold, next_hold)
+            self.assertLess(same, 0.30,
+                            f"扫中帧文案与下一节静止帧文案字形差 {same:.3f}, 文案没跟场景一起切")
+            self.assertGreater(diff, 0.45,
+                               f"两节文案字形差只有 {diff:.3f}, 对照失效")
         finally:
             shutil.rmtree(tmp, ignore_errors=True)
 

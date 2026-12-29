@@ -20,7 +20,9 @@
 快扫窗口里场景先暗到约 15% 亮度、再切到下一节(已转好角度的)
 画面、再亮回来——暗切(见 plan.cut_brightness), 不是交叉淡化,
 更不是整幅画面跟着旋转 30 度; 每节画面按实测 axis 一次性转到当
-节角度后全程冻住. 停顿段内缩放、亮度、扭曲、标签大小、文案位置等
+节角度后全程冻住. 左侧文案(标题 + 日期)与表盘当前节高亮跟场景
+暗切同步: 快扫窗口中点起就切到下一节(见 plan.caption_term),
+不能等到下一节首帧, 否则扫中帧画面是新节、文案还是旧节. 停顿段内缩放、亮度、扭曲、标签大小、文案位置等
 几何量全部冻结在停顿末帧的值(见 plan.hold_frame), 指针纹丝
 不动, 只有蒸汽/水面/粒子等环境特效可以继续动; 快扫用 ease-out
 (起步快), 扫起来像"啪"地一下. 缓慢放大、标签脉动、文案滑动会
@@ -32,8 +34,8 @@ import json, zipfile, subprocess as sp, os, sys, math, shutil
 from pathlib import Path
 import numpy as np, cv2 as c
 from PIL import Image, ImageFont, ImageDraw
-from plan import (beam_envelope, beam_strokes, cut_brightness, terms,
-                  prepare, PACE, default_cuts, needle_angle, HOLD_FRAMES,
+from plan import (beam_envelope, beam_strokes, caption_term, cut_brightness,
+                  terms, prepare, PACE, default_cuts, needle_angle, HOLD_FRAMES,
                   hold_frame)
 
 c.setNumThreads(2)
@@ -469,6 +471,11 @@ def frame_scene(n):
 def make(img, k, n):
     p = n - cuts[k]
     q = cuts[k + 1] - n
+    # 文案所属节气与场景暗切同步(见 plan.caption_term): 快扫窗口
+    # 中点之后场景已是下一节, 左侧文案(标题 + 日期同属一张 tile)
+    # 与表盘当前节高亮必须同帧切到下一节, 不能等到下一节首帧.
+    # 不透明度包络仍按本节 p/q 算, 只换内容, 其余不动.
+    cap_k = caption_term(k, p, pace)
     # 停顿段冻结: 标签大小、标签光晕、文案淡入全部取停顿末帧的值,
     # 文案位置固定不再滑动; 否则停顿段内标签脉动 + 文案滑动, 画面
     # 一直在动, 停顿感全无.
@@ -532,7 +539,7 @@ def make(img, k, n):
             continue
         for j in range(12):
             gj = h * 12 + j
-            active = gj == k
+            active = gj == cap_k
             x, y = point(30 * j, 392)
             zone = im[y - 73 : y + 74, x - 95 : x + 96]
             g = letters[gj][int(active)]
@@ -552,7 +559,7 @@ def make(img, k, n):
                 temp * (1 - alpha)
                 + alpha * ([247, 254, 255] if active else [215, 225, 229]),
             )
-    tile = tiles[k]
+    tile = tiles[cap_k]
     tx = 80
     ty = 235  # 文案位置固定: 停顿段内不再滑动, 只原地淡入
     roi = im[ty : ty + 600, tx : tx + 340]

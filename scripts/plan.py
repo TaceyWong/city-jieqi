@@ -101,6 +101,19 @@ def cut_brightness(f, pace="fast"):
     return 1, 0.15 + 0.85 * ((u - 0.5) / 0.5)
 
 
+def caption_term(k, f, pace="fast"):
+    """左侧文案(标题 + 日期)所属的节气序号.
+
+    文案必须与场景暗切同步(见 cut_brightness): 快扫窗口中点
+    (u=0.5)之后场景已切到下一节, 文案必须同帧切到下一节, 不能
+    等到下一节首帧才换——否则扫中帧画面是新节、文案还是旧节.
+    标题和日期同属一张 tile, 一起切. 末节无下一节, 恒返回 23.
+    """
+    if k >= 23 or f < HOLD_FRAMES[pace]:
+        return k
+    return k + cut_brightness(f, pace)[0]
+
+
 def beam_strokes(n, pace="fast"):
     """光束描画(样片实测): 返回 [(角度, 强度)].
     停顿段: 只有主束, 角度为当节角, 强度按 beam_envelope 衰减;
