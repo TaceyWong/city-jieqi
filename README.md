@@ -20,7 +20,7 @@
   </tr>
 </table>
 
-<video src="https://github.com/TaceyWong/city-jieqi/raw/main/examples/kaifeng/%E5%BC%80%E5%B0%81%E4%BA%8C%E5%8D%81%E5%9B%9B%E8%8A%82%E6%B0%94.mp4" controls width="720"></video>
+https://github.com/TaceyWong/city-jieqi/blob/main/examples/kaifeng/kaifeng.mp4
 
 <sub>样片《开封二十四节气》成片 · 分镜为 AI 艺术化重构，非实拍 · 工程见 <a href="examples/kaifeng/">examples/kaifeng/</a></sub>
 
